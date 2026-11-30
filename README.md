@@ -11,5 +11,4 @@ I write at [54l1m.io](https://54l1m.io) to understand things properly. If a post
 ## Connect With Me
 
 - [Blog](https://54l1m.io)
-- [Gitea](https://git.54l1m.io), where most of my code lives
 - [LinkedIn](https://linkedin.com/in/mhsalimi)
