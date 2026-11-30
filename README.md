@@ -7,8 +7,3 @@ These days I'm a backend engineer in Utrecht, close to ten years in. What I like
 I tinker a lot. My editor is Neovim, my machines run on Nix, and there's a small Kubernetes cluster of Raspberry Pis that teaches me something every time it breaks.
 
 I write at [54l1m.io](https://54l1m.io) to understand things properly. If a post saves you an evening, it did its job.
-
-## Connect With Me
-
-- [Blog](https://54l1m.io)
-- [LinkedIn](https://linkedin.com/in/mhsalimi)
