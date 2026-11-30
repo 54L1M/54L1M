@@ -1,15 +1,15 @@
-### Hi there 👋 
+# Hi, I'm Salim
 
-- 🔭Experienced and passionate software engineer with a strong background in programming and system design.
-  
-- 🌱 Continuously deepening my knowledge across various domains, with a focus on excelling in backend development while advancing skills in data-driven technologies.
+I've been writing code since long before university, starting with C. When I went on to study physics, I found the spot where physics, maths and computers meet: quantum computational physics.
 
-- 👯 Enthusiastic about collaborating on open-source projects and actively participating in tech communities, particularly in backend development, data-related endeavors, and systems engineering.
+These days I'm a backend engineer in Utrecht, close to ten years in. What I liked in physics is what I like in engineering: a problem that doesn't give way on the first try, where you have to understand the whole system before you can change it.
 
-- 💬 Don't hesitate to reach out for discussions on Physics, Data Science, Backend Development, or Data Systems Engineering—I'm here to share insights and contribute to meaningful conversations.
+I tinker a lot. My editor is Neovim, my machines run on Nix, and there's a small Kubernetes cluster of Raspberry Pis that teaches me something every time it breaks.
 
-- ⚡ I use Neovim btw :)
+I write at [54l1m.io](https://54l1m.io) to understand things properly. If a post saves you an evening, it did its job.
 
-### My Toolbox
-[![My Skills](https://skillicons.dev/icons?i=go,py,ts,cs,lua,bash,django,dotnet,vue,angular,tailwind,docker,k8s)]()
+## Connect With Me
 
+- [Blog](https://54l1m.io)
+- [Gitea](https://git.54l1m.io), where most of my code lives
+- [LinkedIn](https://linkedin.com/in/mhsalimi)
